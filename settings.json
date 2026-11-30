@@ -1,0 +1,14 @@
+{
+    "fake-data": [
+        {
+            "name": "aws",
+            "randomvalue": "AKIA2AQ3SW4DEFR56TY7"
+        },
+        {
+            "stuff": "this is not a box. and +this0is0not0a0token0123456789012+"
+        },
+        {
+            "key": "----- BEGIN PRIVATE KEY ----- AAAAAAAAAAAAAAAAA ---- END PRIVATE KEY"
+        }
+    ]
+}
