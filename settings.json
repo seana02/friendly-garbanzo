@@ -2,8 +2,8 @@
     "fake-data": [
         {
             "name": "aws",
-            "random_access_key": "AKIA2AQ3SW4DOFR56TY7",
-            "random_secret_key": "abcdefghijklmnopqrstuvwxyz78901234567890"
+            "random_access_key": "AKIA2AQ3SW4DOFl56TY7",
+            "random_secret_key": "abcdefghijklmn8pqrstuvwxyz78901234567890"
         },
         {
             "stuff": "this is not a box. and +qm30d874jd09283jdl9283jd0s82jdos+"
